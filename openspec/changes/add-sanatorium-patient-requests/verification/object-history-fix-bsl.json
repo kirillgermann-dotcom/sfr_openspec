@@ -1,0 +1,744 @@
+{
+  "task": "I-6754",
+  "date": "2026-12-16",
+  "runtimeExecuted": false,
+  "result": {
+    "ok": true,
+    "at": "mr:Document.mr_ЗаявкаВСанаторий.Module.Object",
+    "summary": "validation passed",
+    "data": {
+      "status": "passed",
+      "at": "mr:Document.mr_ЗаявкаВСанаторий.Module.Object",
+      "kind": "Module",
+      "validators": [
+        "bsl"
+      ],
+      "diagnosticCount": 30,
+      "diagnostics": [
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 4,
+              "startColumn": 10,
+              "endLine": 4,
+              "endColumn": 22
+            }
+          },
+          "code": "DataExchangeLoading",
+          "severity": "warning",
+          "message": "Отсутствует проверка условия ОбменДанными.Загрузка в обработчике события. Необходимо добавить проверку для предотвращения выполнения логики при обмене данными",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 11,
+              "startColumn": 10,
+              "endLine": 11,
+              "endColumn": 19
+            }
+          },
+          "code": "DataExchangeLoading",
+          "severity": "warning",
+          "message": "Отсутствует проверка условия ОбменДанными.Загрузка в обработчике события. Необходимо добавить проверку для предотвращения выполнения логики при обмене данными",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 18,
+              "startColumn": 10,
+              "endLine": 18,
+              "endColumn": 24
+            }
+          },
+          "code": "DataExchangeLoading",
+          "severity": "warning",
+          "message": "Отсутствует проверка условия ОбменДанными.Загрузка в обработчике события. Необходимо добавить проверку для предотвращения выполнения логики при обмене данными",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 35,
+              "startColumn": 47,
+              "endLine": 35,
+              "endColumn": 53
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 35,
+              "startColumn": 55,
+              "endLine": 35,
+              "endColumn": 60
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 35,
+              "startColumn": 62,
+              "endLine": 35,
+              "endColumn": 66
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 35,
+              "startColumn": 68,
+              "endLine": 35,
+              "endColumn": 79
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 35,
+              "startColumn": 81,
+              "endLine": 35,
+              "endColumn": 90
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 35,
+              "startColumn": 92,
+              "endLine": 35,
+              "endColumn": 99
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 35,
+              "startColumn": 101,
+              "endLine": 35,
+              "endColumn": 114
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 35,
+              "startColumn": 116,
+              "endLine": 35,
+              "endColumn": 138
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 35,
+              "startColumn": 140,
+              "endLine": 35,
+              "endColumn": 149
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 35,
+              "startColumn": 151,
+              "endLine": 35,
+              "endColumn": 164
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 35,
+              "startColumn": 166,
+              "endLine": 35,
+              "endColumn": 182
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 35,
+              "startColumn": 184,
+              "endLine": 35,
+              "endColumn": 190
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 91,
+              "startColumn": 48,
+              "endLine": 91,
+              "endColumn": 55
+            }
+          },
+          "code": "AssignAliasFieldsInQuery",
+          "severity": "warning",
+          "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 127,
+              "startColumn": 4,
+              "endLine": 127,
+              "endColumn": 36
+            }
+          },
+          "code": "SetPrivilegedMode",
+          "severity": "warning",
+          "message": "Проверьте установку привилегированного режима",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 160,
+              "startColumn": 8,
+              "endLine": 160,
+              "endColumn": 40
+            }
+          },
+          "code": "SetPrivilegedMode",
+          "severity": "warning",
+          "message": "Проверьте установку привилегированного режима",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 162,
+              "startColumn": 8,
+              "endLine": 162,
+              "endColumn": 40
+            }
+          },
+          "code": "SetPrivilegedMode",
+          "severity": "warning",
+          "message": "Проверьте установку привилегированного режима",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 167,
+              "startColumn": 10,
+              "endLine": 167,
+              "endColumn": 28
+            }
+          },
+          "code": "CognitiveComplexity",
+          "severity": "warning",
+          "message": "Процедура 'ПередЗаписьюЗаявки' имеет когнитивную сложность 33 (максимум: 15). Упростите логику или уменьшите вложенность",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 167,
+              "startColumn": 10,
+              "endLine": 167,
+              "endColumn": 28
+            }
+          },
+          "code": "CyclomaticComplexity",
+          "severity": "warning",
+          "message": "Процедура 'ПередЗаписьюЗаявки' имеет цикломатическую сложность 22 (максимум: 20). Рассмотрите возможность упрощения или разбиения на более мелкие функции",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 214,
+              "startColumn": 8,
+              "endLine": 214,
+              "endColumn": 17
+            }
+          },
+          "code": "IfElseIfEndsWithElse",
+          "severity": "warning",
+          "message": "Конструкция Если-ИначеЕсли должна заканчиваться блоком Иначе",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 239,
+              "startColumn": 4,
+              "endLine": 239,
+              "endColumn": 36
+            }
+          },
+          "code": "SetPrivilegedMode",
+          "severity": "warning",
+          "message": "Проверьте установку привилегированного режима",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 250,
+              "startColumn": 8,
+              "endLine": 250,
+              "endColumn": 40
+            }
+          },
+          "code": "SetPrivilegedMode",
+          "severity": "warning",
+          "message": "Проверьте установку привилегированного режима",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 252,
+              "startColumn": 8,
+              "endLine": 252,
+              "endColumn": 40
+            }
+          },
+          "code": "SetPrivilegedMode",
+          "severity": "warning",
+          "message": "Проверьте установку привилегированного режима",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 265,
+              "startColumn": 4,
+              "endLine": 265,
+              "endColumn": 36
+            }
+          },
+          "code": "SetPrivilegedMode",
+          "severity": "warning",
+          "message": "Проверьте установку привилегированного режима",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 270,
+              "startColumn": 8,
+              "endLine": 270,
+              "endColumn": 40
+            }
+          },
+          "code": "SetPrivilegedMode",
+          "severity": "warning",
+          "message": "Проверьте установку привилегированного режима",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 272,
+              "startColumn": 8,
+              "endLine": 272,
+              "endColumn": 40
+            }
+          },
+          "code": "SetPrivilegedMode",
+          "severity": "warning",
+          "message": "Проверьте установку привилегированного режима",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 279,
+              "startColumn": 10,
+              "endLine": 279,
+              "endColumn": 22
+            }
+          },
+          "code": "DataExchangeLoading",
+          "severity": "warning",
+          "message": "Отсутствует проверка условия ОбменДанными.Загрузка в обработчике события. Необходимо добавить проверку для предотвращения выполнения логики при обмене данными",
+          "tags": [],
+          "validator": "bsl"
+        },
+        {
+          "kind": "diagnostic",
+          "provider": "bsl-analyzer",
+          "location": {
+            "kind": "addressed",
+            "sourceSet": "mr",
+            "metadataPath": "Document.mr_ЗаявкаВСанаторий.ObjectModule",
+            "targetKind": "module"
+          },
+          "focus": {
+            "kind": "sourceRange",
+            "range": {
+              "startLine": 283,
+              "startColumn": 10,
+              "endLine": 283,
+              "endColumn": 24
+            }
+          },
+          "code": "DataExchangeLoading",
+          "severity": "warning",
+          "message": "Отсутствует проверка условия ОбменДанными.Загрузка в обработчике события. Необходимо добавить проверку для предотвращения выполнения логики при обмене данными",
+          "tags": [],
+          "validator": "bsl"
+        }
+      ]
+    },
+    "page": {
+      "stoppedBy": "complete"
+    }
+  }
+}

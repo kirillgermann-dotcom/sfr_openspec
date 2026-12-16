@@ -1,0 +1,859 @@
+{
+  "task": "I-6754",
+  "date": "2026-12-15",
+  "scope": "explicit-metadata-role-checks",
+  "runtimeExecuted": false,
+  "modules": [
+    {
+      "ok": true,
+      "at": "mr:CommonModule.mr_ЗаявкиСервер",
+      "summary": "validation passed",
+      "data": {
+        "status": "passed",
+        "at": "mr:CommonModule.mr_ЗаявкиСервер",
+        "kind": "Module",
+        "validators": [
+          "bsl"
+        ],
+        "diagnosticCount": 30,
+        "diagnostics": [
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 11,
+                "startColumn": 12,
+                "endLine": 11,
+                "endColumn": 40
+              }
+            },
+            "code": "IsInRoleMethod",
+            "severity": "warning",
+            "message": "Для проверки прав доступа в коде следует использовать метод ПравоДоступа",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 20,
+                "startColumn": 4,
+                "endLine": 20,
+                "endColumn": 36
+              }
+            },
+            "code": "SetPrivilegedMode",
+            "severity": "warning",
+            "message": "Проверьте установку привилегированного режима",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 22,
+                "startColumn": 39,
+                "endLine": 22,
+                "endColumn": 50
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 29,
+                "startColumn": 8,
+                "endLine": 29,
+                "endColumn": 40
+              }
+            },
+            "code": "SetPrivilegedMode",
+            "severity": "warning",
+            "message": "Проверьте установку привилегированного режима",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 31,
+                "startColumn": 8,
+                "endLine": 31,
+                "endColumn": 40
+              }
+            },
+            "code": "SetPrivilegedMode",
+            "severity": "warning",
+            "message": "Проверьте установку привилегированного режима",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 48,
+                "startColumn": 4,
+                "endLine": 48,
+                "endColumn": 36
+              }
+            },
+            "code": "SetPrivilegedMode",
+            "severity": "warning",
+            "message": "Проверьте установку привилегированного режима",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 54,
+                "startColumn": 8,
+                "endLine": 54,
+                "endColumn": 40
+              }
+            },
+            "code": "SetPrivilegedMode",
+            "severity": "warning",
+            "message": "Проверьте установку привилегированного режима",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 56,
+                "startColumn": 8,
+                "endLine": 56,
+                "endColumn": 40
+              }
+            },
+            "code": "SetPrivilegedMode",
+            "severity": "warning",
+            "message": "Проверьте установку привилегированного режима",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 68,
+                "startColumn": 47,
+                "endLine": 68,
+                "endColumn": 53
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 68,
+                "startColumn": 55,
+                "endLine": 68,
+                "endColumn": 60
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 68,
+                "startColumn": 62,
+                "endLine": 68,
+                "endColumn": 66
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 68,
+                "startColumn": 68,
+                "endLine": 68,
+                "endColumn": 79
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 68,
+                "startColumn": 81,
+                "endLine": 68,
+                "endColumn": 90
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 68,
+                "startColumn": 92,
+                "endLine": 68,
+                "endColumn": 99
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 68,
+                "startColumn": 101,
+                "endLine": 68,
+                "endColumn": 114
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 68,
+                "startColumn": 116,
+                "endLine": 68,
+                "endColumn": 138
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 68,
+                "startColumn": 140,
+                "endLine": 68,
+                "endColumn": 149
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 68,
+                "startColumn": 151,
+                "endLine": 68,
+                "endColumn": 164
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 68,
+                "startColumn": 166,
+                "endLine": 68,
+                "endColumn": 182
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 68,
+                "startColumn": 184,
+                "endLine": 68,
+                "endColumn": 190
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 134,
+                "startColumn": 8,
+                "endLine": 134,
+                "endColumn": 40
+              }
+            },
+            "code": "SetPrivilegedMode",
+            "severity": "warning",
+            "message": "Проверьте установку привилегированного режима",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 144,
+                "startColumn": 8,
+                "endLine": 144,
+                "endColumn": 40
+              }
+            },
+            "code": "SetPrivilegedMode",
+            "severity": "warning",
+            "message": "Проверьте установку привилегированного режима",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 148,
+                "startColumn": 8,
+                "endLine": 148,
+                "endColumn": 40
+              }
+            },
+            "code": "SetPrivilegedMode",
+            "severity": "warning",
+            "message": "Проверьте установку привилегированного режима",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 157,
+                "startColumn": 4,
+                "endLine": 157,
+                "endColumn": 36
+              }
+            },
+            "code": "SetPrivilegedMode",
+            "severity": "warning",
+            "message": "Проверьте установку привилегированного режима",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 164,
+                "startColumn": 8,
+                "endLine": 164,
+                "endColumn": 40
+              }
+            },
+            "code": "SetPrivilegedMode",
+            "severity": "warning",
+            "message": "Проверьте установку привилегированного режима",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 166,
+                "startColumn": 8,
+                "endLine": 166,
+                "endColumn": 40
+              }
+            },
+            "code": "SetPrivilegedMode",
+            "severity": "warning",
+            "message": "Проверьте установку привилегированного режима",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 203,
+                "startColumn": 35,
+                "endLine": 203,
+                "endColumn": 41
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 203,
+                "startColumn": 43,
+                "endLine": 203,
+                "endColumn": 55
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 203,
+                "startColumn": 57,
+                "endLine": 203,
+                "endColumn": 65
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "CommonModule.mr_ЗаявкиСервер.Module",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 203,
+                "startColumn": 67,
+                "endLine": 203,
+                "endColumn": 73
+              }
+            },
+            "code": "AssignAliasFieldsInQuery",
+            "severity": "warning",
+            "message": "Поле в подзапросе должно иметь псевдоним с ключевым словом AS/КАК",
+            "tags": [],
+            "validator": "bsl"
+          }
+        ]
+      },
+      "page": {
+        "stoppedBy": "complete"
+      }
+    },
+    {
+      "ok": true,
+      "at": "mr:DataProcessor.mr_НастройкаОрганизаций.Form.Форма.Module.Form",
+      "summary": "validation passed",
+      "data": {
+        "status": "passed",
+        "at": "mr:DataProcessor.mr_НастройкаОрганизаций.Form.Форма.Module.Form",
+        "kind": "Module",
+        "validators": [
+          "bsl"
+        ],
+        "diagnosticCount": 2,
+        "diagnostics": [
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "DataProcessor.mr_НастройкаОрганизаций.Form.Форма.FormModule",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 23,
+                "startColumn": 12,
+                "endLine": 23,
+                "endColumn": 68
+              }
+            },
+            "code": "IsInRoleMethod",
+            "severity": "warning",
+            "message": "Для проверки прав доступа в коде следует использовать метод ПравоДоступа",
+            "tags": [],
+            "validator": "bsl"
+          },
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "DataProcessor.mr_НастройкаОрганизаций.Form.Форма.FormModule",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 31,
+                "startColumn": 4,
+                "endLine": 31,
+                "endColumn": 12
+              }
+            },
+            "code": "DeprecatedPlatformApi",
+            "severity": "warning",
+            "message": "Устаревший API \"Сообщить\"",
+            "tags": [
+              "deprecated"
+            ],
+            "validator": "bsl"
+          }
+        ]
+      },
+      "page": {
+        "stoppedBy": "complete"
+      }
+    },
+    {
+      "ok": true,
+      "at": "mr:DataProcessor.mr_УправлениеКвотами.Form.Форма.Module.Form",
+      "summary": "validation passed",
+      "data": {
+        "status": "passed",
+        "at": "mr:DataProcessor.mr_УправлениеКвотами.Form.Форма.Module.Form",
+        "kind": "Module",
+        "validators": [
+          "bsl"
+        ],
+        "diagnosticCount": 1,
+        "diagnostics": [
+          {
+            "kind": "diagnostic",
+            "provider": "bsl-analyzer",
+            "location": {
+              "kind": "addressed",
+              "sourceSet": "mr",
+              "metadataPath": "DataProcessor.mr_УправлениеКвотами.Form.Форма.FormModule",
+              "targetKind": "module"
+            },
+            "focus": {
+              "kind": "sourceRange",
+              "range": {
+                "startLine": 23,
+                "startColumn": 12,
+                "endLine": 23,
+                "endColumn": 62
+              }
+            },
+            "code": "IsInRoleMethod",
+            "severity": "warning",
+            "message": "Для проверки прав доступа в коде следует использовать метод ПравоДоступа",
+            "tags": [],
+            "validator": "bsl"
+          }
+        ]
+      },
+      "page": {
+        "stoppedBy": "complete"
+      }
+    }
+  ]
+}

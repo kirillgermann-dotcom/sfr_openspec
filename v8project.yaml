@@ -1,0 +1,8 @@
+format: DESIGNER
+source-set:
+  - name: region
+    type: CONFIGURATION
+    path: region/configuration
+  - name: mr
+    type: EXTENSION
+    path: region/cfes/mr

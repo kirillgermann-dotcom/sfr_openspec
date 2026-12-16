@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenSpec: Пересмотр плана"
+  short_description: "OpenSpec: пересмотр плана в проекте"
+  default_prompt: "Используй $openspec-update-change для работы с изменением в этом проекте."

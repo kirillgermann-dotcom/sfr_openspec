@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenSpec: Синхронизация спецификаций"
+  short_description: "OpenSpec: синхронизация спецификаций в проекте"
+  default_prompt: "Используй $openspec-sync-specs для работы с изменением в этом проекте."

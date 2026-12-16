@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenSpec: Следующий артефакт"
+  short_description: "OpenSpec: следующий артефакт в проекте"
+  default_prompt: "Используй $openspec-continue-change для работы с изменением в этом проекте."

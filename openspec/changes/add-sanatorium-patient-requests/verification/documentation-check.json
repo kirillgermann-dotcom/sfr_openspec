@@ -1,0 +1,43 @@
+{
+  "markdownFiles": 20,
+  "relativeLinks": 242,
+  "linkErrors": [],
+  "bslMarkers": [
+    {
+      "path": "region\\cfes\\mr\\CommonModules\\mr_ЗаявкиСервер\\Ext\\Module.bsl",
+      "balanced": true
+    },
+    {
+      "path": "region\\cfes\\mr\\DataProcessors\\mr_НастройкаОрганизаций\\Forms\\Форма\\Ext\\Form\\Module.bsl",
+      "balanced": true
+    },
+    {
+      "path": "region\\cfes\\mr\\DataProcessors\\mr_УправлениеКвотами\\Forms\\Форма\\Ext\\Form\\Module.bsl",
+      "balanced": true
+    },
+    {
+      "path": "region\\cfes\\mr\\Documents\\mr_ЗаявкаВСанаторий\\Ext\\ObjectModule.bsl",
+      "balanced": true
+    },
+    {
+      "path": "region\\cfes\\mr\\Documents\\mr_ЗаявкаВСанаторий\\Forms\\ФормаДокумента\\Ext\\Form\\Module.bsl",
+      "balanced": true
+    },
+    {
+      "path": "region\\cfes\\mr\\InformationRegisters\\mr_ГодовыеКвотыСанаториев\\Ext\\RecordSetModule.bsl",
+      "balanced": true
+    },
+    {
+      "path": "region\\cfes\\mr\\InformationRegisters\\mr_ЗанятаяКвотаПоЗаявкам\\Ext\\RecordSetModule.bsl",
+      "balanced": true
+    },
+    {
+      "path": "region\\cfes\\mr\\InformationRegisters\\mr_ИсторияЗаявок\\Ext\\RecordSetModule.bsl",
+      "balanced": true
+    },
+    {
+      "path": "region\\cfes\\mr\\InformationRegisters\\mr_ОрганизацииПользователей\\Ext\\RecordSetModule.bsl",
+      "balanced": true
+    }
+  ]
+}

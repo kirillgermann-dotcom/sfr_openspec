@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenSpec: Реализация изменения"
+  short_description: "OpenSpec: реализация изменения в проекте"
+  default_prompt: "Используй $openspec-apply-change для работы с изменением в этом проекте."

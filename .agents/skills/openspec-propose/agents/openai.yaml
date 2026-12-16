@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenSpec: Подготовка изменения"
+  short_description: "OpenSpec: подготовка изменения в проекте"
+  default_prompt: "Используй $openspec-propose для работы с изменением в этом проекте."

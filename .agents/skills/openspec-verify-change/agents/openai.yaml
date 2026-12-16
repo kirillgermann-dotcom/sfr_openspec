@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenSpec: Проверка изменения"
+  short_description: "OpenSpec: проверка изменения в проекте"
+  default_prompt: "Используй $openspec-verify-change для работы с изменением в этом проекте."

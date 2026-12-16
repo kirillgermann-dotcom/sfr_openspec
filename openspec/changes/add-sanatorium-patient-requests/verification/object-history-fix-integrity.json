@@ -1,0 +1,16 @@
+{
+  "source": "C:\\repos\\sfr_openspec\\region\\cfes\\mr",
+  "files": 36,
+  "objects": 27,
+  "errors": 0,
+  "warnings": 1,
+  "exit_code": 0,
+  "issues": [
+    {
+      "level": "warning",
+      "code": "PARTIAL_ORDER",
+      "path": "Configuration.xml",
+      "message": "Порядок ChildObjects расширения не проверяется: заимствованные и собственные объекты могут группироваться отдельно"
+    }
+  ]
+}

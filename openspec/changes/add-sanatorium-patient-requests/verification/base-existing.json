@@ -1,0 +1,28 @@
+{
+  "source": "C:\\repos\\sfr_openspec\\region\\configuration",
+  "files": 9329,
+  "objects": 5878,
+  "errors": 3,
+  "warnings": 0,
+  "exit_code": 1,
+  "issues": [
+    {
+      "level": "error",
+      "code": "FORM_NAME",
+      "path": "DataProcessors/УдалениеПомеченныхОбъектов/Forms/НастройкиУдаленияОбъектов/Ext/Form.xml",
+      "message": "Повторное имя Addition в одной области формы"
+    },
+    {
+      "level": "error",
+      "code": "FORM_NAME",
+      "path": "DataProcessors/УдалениеПомеченныхОбъектов/Forms/НастройкиУдаленияОбъектов/Ext/Form.xml",
+      "message": "Повторное имя ContextMenu в одной области формы"
+    },
+    {
+      "level": "error",
+      "code": "FORM_NAME",
+      "path": "DataProcessors/УдалениеПомеченныхОбъектов/Forms/НастройкиУдаленияОбъектов/Ext/Form.xml",
+      "message": "Повторное имя ExtendedTooltip в одной области формы"
+    }
+  ]
+}

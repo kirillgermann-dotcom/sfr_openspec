@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenSpec: Исследование задачи"
+  short_description: "OpenSpec: исследование задачи в проекте"
+  default_prompt: "Используй $openspec-explore для работы с изменением в этом проекте."

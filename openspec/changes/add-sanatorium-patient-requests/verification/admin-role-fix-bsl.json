@@ -1,0 +1,22 @@
+{
+  "task": "I-6754",
+  "runtimeExecuted": false,
+  "result": {
+    "ok": true,
+    "at": "mr:CommonModule.УправлениеДоступомСлужебный",
+    "summary": "validation passed",
+    "data": {
+      "status": "passed",
+      "at": "mr:CommonModule.УправлениеДоступомСлужебный",
+      "kind": "Module",
+      "validators": [
+        "bsl"
+      ],
+      "diagnosticCount": 0,
+      "diagnostics": []
+    },
+    "page": {
+      "stoppedBy": "complete"
+    }
+  }
+}

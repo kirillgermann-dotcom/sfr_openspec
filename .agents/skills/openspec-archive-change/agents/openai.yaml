@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenSpec: Архивирование изменения"
+  short_description: "OpenSpec: архивирование изменения в проекте"
+  default_prompt: "Используй $openspec-archive-change для работы с изменением в этом проекте."
